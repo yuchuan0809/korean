@@ -1,539 +1,539 @@
 <!DOCTYPE html>
 <html lang="zh-TW">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>首爾姐妹 5D4N 行程表 (含詳細行李資訊)</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Noto Sans TC', sans-serif;
-            background-color: #f8f9fa;
-            scroll-behavior: smooth;
-        }
-        .btn-naver {
-            background-color: #03c75a;
-            color: white;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 12px;
-            border-radius: 12px;
-            font-weight: 700;
-            width: 100%;
-            margin-top: 8px;
-            box-shadow: 0 2px 4px rgba(3, 199, 90, 0.2);
-        }
-        .timeline-card {
-            background: white;
-            border-radius: 20px;
-            padding: 20px;
-            margin-bottom: 24px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
-            border-left: 5px solid #3b82f6;
-        }
-        .medical-card {
-            border-left-color: #ef4444;
-            background-color: #fff5f5;
-        }
-        .transport-info {
-            background-color: #f1f5f9;
-            padding: 12px;
-            border-radius: 10px;
-            font-size: 0.875rem;
-            color: #475569;
-            margin-top: 10px;
-        }
-        .day-header {
-            position: sticky;
-            top: 64px;
-            z-index: 40;
-            background: rgba(248, 249, 250, 0.95);
-            padding: 12px 0;
-        }
-        .luggage-box {
-            background-color: rgba(255, 255, 255, 0.1);
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            border-radius: 15px;
-            padding: 15px;
-            margin-top: 15px;
-        }
-    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>首爾姐妹 5D4N 行程表 (含詳細行李資訊)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #f8f9fa;
+            scroll-behavior: smooth;
+        }
+        .btn-naver {
+            background-color: #03c75a;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px;
+            border-radius: 12px;
+            font-weight: 700;
+            width: 100%;
+            margin-top: 8px;
+            box-shadow: 0 2px 4px rgba(3, 199, 90, 0.2);
+        }
+        .timeline-card {
+            background: white;
+            border-radius: 20px;
+            padding: 20px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            border-left: 5px solid #3b82f6;
+        }
+        .medical-card {
+            border-left-color: #ef4444;
+            background-color: #fff5f5;
+        }
+        .transport-info {
+            background-color: #f1f5f9;
+            padding: 12px;
+            border-radius: 10px;
+            font-size: 0.875rem;
+            color: #475569;
+            margin-top: 10px;
+        }
+        .day-header {
+            position: sticky;
+            top: 64px;
+            z-index: 40;
+            background: rgba(248, 249, 250, 0.95);
+            padding: 12px 0;
+        }
+        .luggage-box {
+            background-color: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 15px;
+            padding: 15px;
+            margin-top: 15px;
+        }
+    </style>
 </head>
 <body class="pb-10">
 
-    <!-- Top Navbar -->
-    <nav class="sticky top-0 z-50 bg-white shadow-sm border-b px-4 h-16 flex items-center justify-between">
-        <h1 class="font-bold text-lg text-slate-800">首爾 5D4N 姐妹之旅</h1>
-        <div class="flex gap-2">
-            <a href="#day1" class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-xs font-bold">D1</a>
-            <a href="#day2" class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-xs font-bold">D2</a>
-            <a href="#day3" class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-xs font-bold">D3</a>
-            <a href="#day4" class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-xs font-bold">D4</a>
-            <a href="#day5" class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-xs font-bold">D5</a>
-        </div>
-    </nav>
+    <!-- Top Navbar -->
+    <nav class="sticky top-0 z-50 bg-white shadow-sm border-b px-4 h-16 flex items-center justify-between">
+        <h1 class="font-bold text-lg text-slate-800">首爾 5D4N 姐妹之旅</h1>
+        <div class="flex gap-2">
+            <a href="#day1" class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-xs font-bold">D1</a>
+            <a href="#day2" class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-xs font-bold">D2</a>
+            <a href="#day3" class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-xs font-bold">D3</a>
+            <a href="#day4" class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-xs font-bold">D4</a>
+            <a href="#day5" class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-xs font-bold">D5</a>
+        </div>
+    </nav>
 
-    <main class="max-w-md mx-auto px-4 mt-6">
+    <main class="max-w-md mx-auto px-4 mt-6">
 
-        <!-- Info Block: Flights & Hotels -->
-        <section id="top" class="mb-12">
-            <div class="bg-slate-900 text-white p-6 rounded-3xl mb-6 shadow-lg">
-                <h2 class="text-xl font-bold mb-4 flex items-center gap-2">✈️ 航班與行李資訊</h2>
-                
-                <!-- Outbound Flight -->
-                <div class="space-y-4 text-sm opacity-90 mb-8">
-                    <div class="border-l-4 border-blue-400 pl-3">
-                        <p class="font-bold text-lg">去程 (1/16 五)：真航空 LJ736</p>
-                        <p>11:00 台中 (RMQ) T1 起飛</p>
-                        <p>14:40 仁川 (ICN) T2 抵達</p>
-                        <p>訂位代號：X69S72</p>
-                    </div>
-                    
-                    <div class="luggage-box text-xs space-y-4">
-                        <p class="font-bold text-blue-300 text-sm">🧳 台中-首爾 行李規範</p>
-                        <div class="space-y-2">
-                            <p class="font-bold underline text-white">FANG YU CHUAN</p>
-                            <p>● 個人物品：1件 (置於前座下方 | 上限40*30*15CM)</p>
-                            <p>● 手提行李：1x10公斤 (上限115CM | 上限40*20*55CM)</p>
-                            <p>● 託運行李：15公斤 (上限203CM)</p>
-                        </div>
-                        <div class="space-y-2 border-t border-slate-700 pt-2">
-                            <p class="font-bold underline text-white">TSAI YA CHU</p>
-                            <p>● 個人物品：1件 (置於前座下方 | 上限40*30*15CM)</p>
-                            <p>● 手提行李：1x10公斤 (上限115CM | 上限40*20*55CM)</p>
-                            <p>● 託運行李：15公斤</p>
-                        </div>
-                        <p class="text-[10px] italic opacity-70 mt-2">※ 對於購買特定航段的行李限額, 目前無法取得相關資訊。我們建議您直接聯繫航空公司。</p>
-                    </div>
-                </div>
+        <!-- Info Block: Flights & Hotels -->
+        <section id="top" class="mb-12">
+            <div class="bg-slate-900 text-white p-6 rounded-3xl mb-6 shadow-lg">
+                <h2 class="text-xl font-bold mb-4 flex items-center gap-2">✈️ 航班與行李資訊</h2>
+                
+                <!-- Outbound Flight -->
+                <div class="space-y-4 text-sm opacity-90 mb-8">
+                    <div class="border-l-4 border-blue-400 pl-3">
+                        <p class="font-bold text-lg">去程 (1/16 五)：真航空 LJ736</p>
+                        <p>11:00 台中 (RMQ) T1 起飛</p>
+                        <p>14:40 仁川 (ICN) T2 抵達</p>
+                        <p>訂位代號：X69S72</p>
+                    </div>
+                    
+                    <div class="luggage-box text-xs space-y-4">
+                        <p class="font-bold text-blue-300 text-sm">🧳 台中-首爾 行李規範</p>
+                        <div class="space-y-2">
+                            <p class="font-bold underline text-white">FANG YU CHUAN</p>
+                            <p>● 個人物品：1件 (置於前座下方 | 上限40*30*15CM)</p>
+                            <p>● 手提行李：1x10公斤 (上限115CM | 上限40*20*55CM)</p>
+                            <p>● 託運行李：15公斤 (上限203CM)</p>
+                        </div>
+                        <div class="space-y-2 border-t border-slate-700 pt-2">
+                            <p class="font-bold underline text-white">TSAI YA CHU</p>
+                            <p>● 個人物品：1件 (置於前座下方 | 上限40*30*15CM)</p>
+                            <p>● 手提行李：1x10公斤 (上限115CM | 上限40*20*55CM)</p>
+                            <p>● 託運行李：15公斤</p>
+                        </div>
+                        <p class="text-[10px] italic opacity-70 mt-2">※ 對於購買特定航段的行李限額, 目前無法取得相關資訊。我們建議您直接聯繫航空公司。</p>
+                    </div>
+                </div>
 
-                <!-- Inbound Flight -->
-                <div class="space-y-4 text-sm opacity-90">
-                    <div class="border-l-4 border-slate-400 pl-3">
-                        <p class="font-bold text-lg">回程 (1/20 二)：酷航 TR897</p>
-                        <p>23:00 仁川 (ICN) T1 起飛</p>
-                        <p>00:45 (+1) 台北 (TPE) T1 抵達</p>
-                        <p>訂位代號：X7GI8F</p>
-                    </div>
+                <!-- Inbound Flight -->
+                <div class="space-y-4 text-sm opacity-90">
+                    <div class="border-l-4 border-slate-400 pl-3">
+                        <p class="font-bold text-lg">回程 (1/20 二)：酷航 TR897</p>
+                        <p>23:00 仁川 (ICN) T1 起飛</p>
+                        <p>00:45 (+1) 台北 (TPE) T1 抵達</p>
+                        <p>訂位代號：X7GI8F</p>
+                    </div>
 
-                    <div class="luggage-box text-xs space-y-4">
-                        <p class="font-bold text-slate-300 text-sm">🧳 首爾-台北 行李規範</p>
-                        <div class="space-y-2">
-                            <p class="font-bold underline text-white">FANG YU CHUAN</p>
-                            <p>● 個人物品：1件 (重量含在手提內 | 上限40*30*10CM)</p>
-                            <p>● 手提行李：1件共10公斤(含個人物品 | 上限115CM | 54*38*23CM)</p>
-                            <p>● 託運行李：30公斤 (上限158CM)</p>
-                        </div>
-                        <div class="space-y-2 border-t border-slate-700 pt-2">
-                            <p class="font-bold underline text-white">TSAI YA CHU</p>
-                            <p>● 個人物品：1件 (重量含在手提內 | 上限40*30*10CM)</p>
-                            <p>● 手提行李：1件共10公斤(含個人物品 | 上限115CM | 54*38*23CM)</p>
-                            <p>● 託運行李：30公斤</p>
-                        </div>
-                        <p class="text-[10px] italic opacity-70 mt-2">※ 對於購買特定航段的行李限額, 目前無法取得相關資訊。我們建議您直接聯繫航空公司。</p>
-                    </div>
-                </div>
-            </div>
+                    <div class="luggage-box text-xs space-y-4">
+                        <p class="font-bold text-slate-300 text-sm">🧳 首爾-台北 行李規範</p>
+                        <div class="space-y-2">
+                            <p class="font-bold underline text-white">FANG YU CHUAN</p>
+                            <p>● 個人物品：1件 (重量含在手提內 | 上限40*30*10CM)</p>
+                            <p>● 手提行李：1件共10公斤(含個人物品 | 上限115CM | 54*38*23CM)</p>
+                            <p>● 託運行李：30公斤 (上限158CM)</p>
+                        </div>
+                        <div class="space-y-2 border-t border-slate-700 pt-2">
+                            <p class="font-bold underline text-white">TSAI YA CHU</p>
+                            <p>● 個人物品：1件 (重量含在手提內 | 上限40*30*10CM)</p>
+                            <p>● 手提行李：1件共10公斤(含個人物品 | 上限115CM | 54*38*23CM)</p>
+                            <p>● 託運行李：30公斤</p>
+                        </div>
+                        <p class="text-[10px] italic opacity-70 mt-2">※ 對於購買特定航段的行李限額, 目前無法取得相關資訊。我們建議您直接聯繫航空公司。</p>
+                    </div>
+                </div>
+            </div>
 
-            <h2 class="text-xl font-bold mb-4 flex items-center gap-2">🏨 住宿資訊</h2>
-            <div class="space-y-4">
-                <div class="bg-white p-5 rounded-3xl shadow-sm border border-slate-100">
-                    <p class="font-bold text-blue-600 mb-1">主要住宿 (1/16-1/20)</p>
-                    <p class="font-bold text-lg mb-1">Wecostay Myeongdong</p>
-                    <p class="text-xs text-slate-500 mb-3">地址：서울 중구 창경궁로1길 14</p>
-                    <a href="https://naver.me/xZVbpzu7" target="_blank" class="btn-naver">開啟 Naver Map 地圖</a>
-                </div>
-                <div class="bg-amber-50 p-5 rounded-3xl shadow-sm border border-amber-100">
-                    <p class="font-bold text-amber-600 mb-1">筑 暫住 (1/16一晚)</p>
-                    <p class="font-bold text-lg mb-1">SR Hotel Sadang</p>
-                    <p class="text-xs text-slate-500 mb-3">地址：서울 동작구 동작대로1길 15</p>
-                    <a href="https://naver.me/5YZQm1v3" target="_blank" class="btn-naver">開啟 Naver Map 地圖</a>
-                </div>
-            </div>
-        </section>
+            <h2 class="text-xl font-bold mb-4 flex items-center gap-2">🏨 住宿資訊</h2>
+            <div class="space-y-4">
+                <div class="bg-white p-5 rounded-3xl shadow-sm border border-slate-100">
+                    <p class="font-bold text-blue-600 mb-1">主要住宿 (1/16-1/20)</p>
+                    <p class="font-bold text-lg mb-1">Wecostay Myeongdong</p>
+                    <p class="text-xs text-slate-500 mb-3">地址：서울 중구 창경궁로1길 14</p>
+                    <a href="https://naver.me/xZVbpzu7" target="_blank" class="btn-naver">開啟 Naver Map 地圖</a>
+                </div>
+                <div class="bg-amber-50 p-5 rounded-3xl shadow-sm border border-amber-100">
+                    <p class="font-bold text-amber-600 mb-1">筑 暫住 (1/16一晚)</p>
+                    <p class="font-bold text-lg mb-1">SR Hotel Sadang</p>
+                    <p class="text-xs text-slate-500 mb-3">地址：서울 동작구 동작대로1길 15</p>
+                    <a href="https://naver.me/5YZQm1v3" target="_blank" class="btn-naver">開啟 Naver Map 地圖</a>
+                </div>
+            </div>
+        </section>
 
-        <hr class="mb-12 border-slate-200">
+        <hr class="mb-12 border-slate-200">
 
-        <!-- Day 1 -->
-        <section id="day1" class="scroll-mt-20">
-            <div class="day-header">
-                <h2 class="text-2xl font-black text-blue-600 flex items-center gap-2">🗓️ Day 1｜1/16 (五)</h2>
-                <p class="text-sm font-bold text-slate-400">抵達、換錢、明洞逛街</p>
-            </div>
-            
-            <div class="mt-4">
-                <div class="timeline-card">
-                    <p class="text-sm font-black text-blue-600 mb-1">🕐 14:40</p>
-                    <h3 class="font-bold text-lg">抵達仁川機場 T2</h3>
-                    <p class="text-sm text-slate-600">入境、領行李。</p>
-                    <div class="transport-info">
-                        <p class="font-bold">🔻 移動：機場 ➔ 飯店 (62km)</p>
-                        <p>🚌 機場巴士 6001：約 80-90 分鐘 (推薦)</p>
-                        <p>🚕 計程車：約 70 分鐘 (約 7-8萬韓元)</p>
-                    </div>
-                </div>
+        <!-- Day 1 -->
+        <section id="day1" class="scroll-mt-20">
+            <div class="day-header">
+                <h2 class="text-2xl font-black text-blue-600 flex items-center gap-2">🗓️ Day 1｜1/16 (五)</h2>
+                <p class="text-sm font-bold text-slate-400">抵達、換錢、明洞逛街</p>
+            </div>
+            
+            <div class="mt-4">
+                <div class="timeline-card">
+                    <p class="text-sm font-black text-blue-600 mb-1">🕐 14:40</p>
+                    <h3 class="font-bold text-lg">抵達仁川機場 T2</h3>
+                    <p class="text-sm text-slate-600">入境、領行李。</p>
+                    <div class="transport-info">
+                        <p class="font-bold">🔻 移動：機場 ➔ 飯店 (62km)</p>
+                        <p>🚌 機場巴士 6001：約 80-90 分鐘 (推薦)</p>
+                        <p>🚕 計程車：約 70 分鐘 (約 7-8萬韓元)</p>
+                    </div>
+                </div>
 
-                <div class="timeline-card">
-                    <p class="text-sm font-black text-blue-600 mb-1">🕔 17:15</p>
-                    <h3 class="font-bold text-lg">飯店放行李</h3>
-                    <p class="text-sm">地點：Wecostay Myeongdong</p>
-                    <div class="transport-info">
-                        <p class="font-bold">🔻 移動：飯店 ➔ 換錢 (1.2km)</p>
-                        <p>🚶 步行：約 15 分鐘 / 🚕 計程車：約 5 分鐘</p>
-                    </div>
-                </div>
+                <div class="timeline-card">
+                    <p class="text-sm font-black text-blue-600 mb-1">🕔 17:15</p>
+                    <h3 class="font-bold text-lg">飯店放行李</h3>
+                    <p class="text-sm">地點：Wecostay Myeongdong</p>
+                    <div class="transport-info">
+                        <p class="font-bold">🔻 移動：飯店 ➔ 換錢 (1.2km)</p>
+                        <p>🚶 步行：約 15 分鐘 / 🚕 計程車：約 5 分鐘</p>
+                    </div>
+                </div>
 
-                <div class="timeline-card">
-                    <p class="text-sm font-black text-blue-600 mb-1">💱 17:40</p>
-                    <h3 class="font-bold text-lg">明洞換錢</h3>
-                    <p class="text-sm text-slate-600">地點：明洞大使館或一品香換錢所</p>
-                </div>
+                <div class="timeline-card">
+                    <p class="text-sm font-black text-blue-600 mb-1">💱 17:40</p>
+                    <h3 class="font-bold text-lg">明洞換錢</h3>
+                    <p class="text-sm text-slate-600">地點：明洞大使館或一品香換錢所</p>
+                </div>
 
-                <div class="timeline-card">
-                    <p class="text-sm font-black text-blue-600 mb-1">🧸 18:30</p>
-                    <h3 class="font-bold text-lg">明洞逛街、晚餐</h3>
-                    <p class="text-sm text-slate-600 mb-3">LINE FRIENDS SQUARE (22:00關門)<br>MLB 明洞旗艦店 (22:00關門)<br>晚餐可於明洞商圈解決。</p>
-                    <div class="space-y-2">
-                        <a href="https://naver.me/5dud7y4Z" target="_blank" class="btn-naver">開啟明洞 MLB 地圖</a>
-                        <a href="https://naver.me/xNLZ3Nr3" target="_blank" class="btn-naver">開啟明洞 LINE FRIENDS SQUARE 地圖</a>
-                    </div>
-                </div>
+                <div class="timeline-card">
+                    <p class="text-sm font-black text-blue-600 mb-1">🧸 18:30</p>
+                    <h3 class="font-bold text-lg">明洞逛街、晚餐</h3>
+                    <p class="text-sm text-slate-600 mb-3">LINE FRIENDS SQUARE (22:00關門)<br>MLB 明洞旗艦店 (22:00關門)<br>晚餐可於明洞商圈解決。</p>
+                    <div class="space-y-2">
+                        <a href="https://naver.me/5dud7y4Z" target="_blank" class="btn-naver">開啟明洞 MLB 地圖</a>
+                        <a href="https://naver.me/xNLZ3Nr3" target="_blank" class="btn-naver">開啟明洞 LINE FRIENDS SQUARE 地圖</a>
+                    </div>
+                </div>
 
-                <div class="timeline-card border-l-amber-500">
-                    <p class="text-sm font-black text-amber-600 mb-1">👋 21:00</p>
-                    <h3 class="font-bold text-lg text-amber-700">筑 前往舍堂</h3>
-                    <p class="text-sm text-slate-600">搭乘地鐵 4 號線前往 SR Hotel Sadang (舍堂站)。</p>
-                </div>
-            </div>
-        </section>
+                <div class="timeline-card border-l-amber-500">
+                    <p class="text-sm font-black text-amber-600 mb-1">👋 21:00</p>
+                    <h3 class="font-bold text-lg text-amber-700">筑 前往舍堂</h3>
+                    <p class="text-sm text-slate-600">搭乘地鐵 4 號線前往 SR Hotel Sadang (舍堂站)。</p>
+                </div>
+            </div>
+        </section>
 
-        <!-- Day 2 -->
-        <section id="day2" class="scroll-mt-20 mt-12">
-            <div class="day-header">
-                <h2 class="text-2xl font-black text-indigo-600 flex items-center gap-2">🗓️ Day 2｜1/17 (六)</h2>
-                <p class="text-sm font-bold text-slate-400">弘大午餐、醫美(Fang)、龍山</p>
-            </div>
-            
-            <div class="mt-4">
-                <div class="timeline-card">
-                    <p class="text-sm font-black text-indigo-600 mb-1">🛌 上午</p>
-                    <h3 class="font-bold text-lg">自由活動</h3>
-                    <p class="text-sm text-slate-600">睡飽後準備出門，直接前往弘大。</p>
-                    <div class="transport-info">
-                        <p class="font-bold">11:20｜前往弘大</p>
-                        <p>🔻 移動：飯店 ➔ 弘大 (6.5km)</p>
-                        <p>🚇 地鐵：約 25-30 分鐘 (乙支路4街➔弘大入口)</p>
-                    </div>
-                </div>
+        <!-- Day 2 -->
+        <section id="day2" class="scroll-mt-20 mt-12">
+            <div class="day-header">
+                <h2 class="text-2xl font-black text-indigo-600 flex items-center gap-2">🗓️ Day 2｜1/17 (六)</h2>
+                <p class="text-sm font-bold text-slate-400">弘大午餐、醫美(Fang)、龍山</p>
+            </div>
+            
+            <div class="mt-4">
+                <div class="timeline-card">
+                    <p class="text-sm font-black text-indigo-600 mb-1">🛌 上午</p>
+                    <h3 class="font-bold text-lg">自由活動</h3>
+                    <p class="text-sm text-slate-600">睡飽後準備出門，直接前往弘大。</p>
+                    <div class="transport-info">
+                        <p class="font-bold">11:20｜前往弘大</p>
+                        <p>🔻 移動：飯店 ➔ 弘大 (6.5km)</p>
+                        <p>🚇 地鐵：約 25-30 分鐘 (乙支路4街➔弘大入口)</p>
+                    </div>
+                </div>
 
-                <div class="timeline-card">
-                    <p class="text-sm font-black text-red-600 mb-1">🥩 12:00</p>
-                    <h3 class="font-bold text-lg">Woohwa 牛火 (弘大午餐)</h3>
-                    <p class="text-sm text-blue-600 font-bold mb-2">喵的合作推薦</p>
-                    <div class="text-sm space-y-1 mb-4">
-                        <p>名稱：Woohwa Hongdae (우화 홍대본점)</p>
-                        <p>說明：K-BBQ 韓牛、牛肉餅</p>
-                        <p>地址：서울 마포구 홍익로5안길 24 2층</p>
-                        <p>🚶 步行：約 10 分鐘 (往延南洞方向)</p>
-                    </div>
-                    <a href="https://naver.me/5tfgOJCD" target="_blank" class="btn-naver">開啟 Woohwa 地圖</a>
-                </div>
+                <div class="timeline-card">
+                    <p class="text-sm font-black text-red-600 mb-1">🥩 12:00</p>
+                    <h3 class="font-bold text-lg">Woohwa 牛火 (弘大午餐)</h3>
+                    <p class="text-sm text-blue-600 font-bold mb-2">喵的合作推薦</p>
+                    <div class="text-sm space-y-1 mb-4">
+                        <p>名稱：Woohwa Hongdae (우화 홍대본점)</p>
+                        <p>說明：K-BBQ 韓牛、牛肉餅</p>
+                        <p>地址：서울 마포구 홍익로5안길 24 2층</p>
+                        <p>🚶 步行：約 10 分鐘 (往延南洞方向)</p>
+                    </div>
+                    <a href="https://naver.me/5tfgOJCD" target="_blank" class="btn-naver">開啟 Woohwa 地圖</a>
+                </div>
 
-                <div class="timeline-card">
-                    <p class="text-sm font-black text-pink-500 mb-1">🍰 13:30</p>
-                    <h3 class="font-bold text-lg">Pat à Cake (延南洞甜點)</h3>
-                    <div class="text-sm space-y-1 mb-4">
-                        <p>名稱：Paet Eo Cake (팻어케이크 연남점)</p>
-                        <p>說明：草莓蛋糕名店，吃完走回弘大站。</p>
-                        <p>地址：서울 마포구 연남동 383-38</p>
-                    </div>
-                    <a href="https://naver.me/GUmFLeo8" target="_blank" class="btn-naver">開啟甜點店地圖</a>
-                </div>
+                <div class="timeline-card">
+                    <p class="text-sm font-black text-pink-500 mb-1">🍰 13:30</p>
+                    <h3 class="font-bold text-lg">Pat à Cake (延南洞甜點)</h3>
+                    <div class="text-sm space-y-1 mb-4">
+                        <p>名稱：Paet Eo Cake (팻어케이크 연남점)</p>
+                        <p>說明：草莓蛋糕名店，吃完走回弘大站。</p>
+                        <p>地址：서울 마포구 연남동 383-38</p>
+                    </div>
+                    <a href="https://naver.me/GUmFLeo8" target="_blank" class="btn-naver">開啟甜點店地圖</a>
+                </div>
 
-                <div class="timeline-card medical-card">
-                    <p class="text-sm font-black text-red-600 mb-1">💉 14:30</p>
-                    <h3 class="font-bold text-lg text-red-700 underline">弘大醫美 (僅 Fang Yu Chuan)</h3>
-                    <div class="text-sm space-y-2 mt-2">
-                        <p>名稱：Pang Clinic (팡클리닉의원)</p>
-                        <p>地址：서울 마포구 양化로 140 9층 (弘大入口站 9號出口)</p>
-                        <div class="bg-white p-3 rounded-xl border border-red-100 font-bold mt-2">
-                            <p>● 預約時間：14:30</p>
-                            <p>● 生日：1993.08.09</p>
-                            <p class="text-red-600">● 項目：美刀300發 + 肉毒咀嚼肌</p>
-                        </div>
-                    </div>
-                    <a href="https://naver.me/FoIbM1ym" target="_blank" class="btn-naver">開啟診所地圖</a>
-                </div>
+                <div class="timeline-card medical-card">
+                    <p class="text-sm font-black text-red-600 mb-1">💉 14:30</p>
+                    <h3 class="font-bold text-lg text-red-700 underline">弘大醫美 (僅 Fang Yu Chuan)</h3>
+                    <div class="text-sm space-y-2 mt-2">
+                        <p>名稱：Pang Clinic (팡클리닉의원)</p>
+                        <p>地址：서울 마포구 양化로 140 9층 (弘大入口站 9號出口)</p>
+                        <div class="bg-white p-3 rounded-xl border border-red-100 font-bold mt-2">
+                            <p>● 預約時間：14:30</p>
+                            <p>● 生日：1993.08.09</p>
+                            <p class="text-red-600">● 項目：美刀300發 + 肉毒咀嚼肌</p>
+                        </div>
+                    </div>
+                    <a href="https://naver.me/FoIbM1ym" target="_blank" class="btn-naver">開啟診所地圖</a>
+                </div>
 
-                <div class="timeline-card">
-                    <p class="text-sm font-black text-slate-500 mb-1">🎨 14:30</p>
-                    <h3 class="font-bold text-lg">KT&G 想像庭院</h3>
-                    <p class="text-sm text-slate-600 mb-3">名稱：KT&G SangsangMaDang<br>說明：就在醫美診所步行 5-8 分鐘距離。</p>
-                    <a href="https://naver.me/5k7f8Qpw" target="_blank" class="btn-naver">開啟想像庭院地圖</a>
-                </div>
+                <div class="timeline-card">
+                    <p class="text-sm font-black text-slate-500 mb-1">🎨 14:30</p>
+                    <h3 class="font-bold text-lg">KT&G 想像庭院</h3>
+                    <p class="text-sm text-slate-600 mb-3">名稱：KT&G SangsangMaDang<br>說明：就在醫美診所步行 5-8 分鐘距離。</p>
+                    <a href="https://naver.me/5k7f8Qpw" target="_blank" class="btn-naver">開啟想像庭院地圖</a>
+                </div>
 
-                <div class="timeline-card">
-                    <p class="text-sm font-black text-slate-500 mb-1">👕 16:30</p>
-                    <h3 class="font-bold text-lg">MUSINSA (龍山店)</h3>
-                    <div class="text-sm space-y-2 mb-4">
-                        <p>名稱：MUSINSA STANDARD Yongsan</p>
-                        <p>地址：서울 용산구 한강대로23길 55 2층 (I'PARK Mall)</p>
-                        <p class="text-blue-600 font-bold">16:00｜會合前往龍山<br>🔻 移動：弘大 ➔ 龍山 (6km) / 🚇 地鐵：約 20 分鐘 (京義中央線)</p>
-                    </div>
-                    <a href="https://naver.me/GZ6r6ot5" target="_blank" class="btn-naver">開啟龍山 MUSINSA 地圖</a>
-                </div>
+                <div class="timeline-card">
+                    <p class="text-sm font-black text-slate-500 mb-1">👕 16:30</p>
+                    <h3 class="font-bold text-lg">MUSINSA (龍山店)</h3>
+                    <div class="text-sm space-y-2 mb-4">
+                        <p>名稱：MUSINSA STANDARD Yongsan</p>
+                        <p>地址：서울 용산구 한강대로23길 55 2층 (I'PARK Mall)</p>
+                        <p class="text-blue-600 font-bold">16:00｜會合前往龍山<br>🔻 移動：弘大 ➔ 龍山 (6km) / 🚇 地鐵：約 20 分鐘 (京義中央線)</p>
+                    </div>
+                    <a href="https://naver.me/GZ6r6ot5" target="_blank" class="btn-naver">開啟龍山 MUSINSA 地圖</a>
+                </div>
 
-                <div class="timeline-card">
-                    <p class="text-sm font-black text-slate-500 mb-1">🧢 18:30</p>
-                    <h3 class="font-bold text-lg">MLB Myeongdong Central</h3>
-                    <div class="transport-info mb-4">
-                        <p>🔻 移動：龍山 ➔ 明洞 (5km) / 🚇 地鐵：約 15 分鐘</p>
-                    </div>
-                    <a href="https://naver.me/5dud7y4Z" target="_blank" class="btn-naver">開啟明洞 MLB 地圖</a>
-                </div>
+                <div class="timeline-card">
+                    <p class="text-sm font-black text-slate-500 mb-1">🧢 18:30</p>
+                    <h3 class="font-bold text-lg">MLB Myeongdong Central</h3>
+                    <div class="transport-info mb-4">
+                        <p>🔻 移動：龍山 ➔ 明洞 (5km) / 🚇 地鐵：約 15 分鐘</p>
+                    </div>
+                    <a href="https://naver.me/5dud7y4Z" target="_blank" class="btn-naver">開啟明洞 MLB 地圖</a>
+                </div>
 
-                <div class="timeline-card border-l-green-500 bg-green-50">
-                    <p class="text-sm font-black text-green-600 mb-1">👯‍♀️ 19:00</p>
-                    <h3 class="font-bold text-lg text-green-700">朋友會合</h3>
-                    <p class="text-sm text-green-800 italic">朋友從 SR Hotel 返回 Wecostay 會合。</p>
-                </div>
-            </div>
-        </section>
+                <div class="timeline-card border-l-green-500 bg-green-50">
+                    <p class="text-sm font-black text-green-600 mb-1">👯‍♀️ 19:00</p>
+                    <h3 class="font-bold text-lg text-green-700">朋友會合</h3>
+                    <p class="text-sm text-green-800 italic">朋友從 SR Hotel 返回 Wecostay 會合。</p>
+                </div>
+            </div>
+        </section>
 
-        <!-- Day 3 -->
-        <section id="day3" class="scroll-mt-20 mt-12">
-            <div class="day-header">
-                <h2 class="text-2xl font-black text-teal-600 flex items-center gap-2">🗓️ Day 3｜1/18 (日)</h2>
-                <p class="text-sm font-bold text-slate-400">聖水洞 (Seongsu) 巡禮</p>
-            </div>
-            
-            <div class="mt-4">
-                <div class="transport-info mb-6 bg-teal-50 text-teal-700">
-                    <p>🔻 移動：飯店 ➔ 聖水 (7km) / 🚇 地鐵 2號線：約 20-25 分鐘 / 🚕 計程車：約 20 分鐘</p>
-                </div>
+        <!-- Day 3 -->
+        <section id="day3" class="scroll-mt-20 mt-12">
+            <div class="day-header">
+                <h2 class="text-2xl font-black text-teal-600 flex items-center gap-2">🗓️ Day 3｜1/18 (日)</h2>
+                <p class="text-sm font-bold text-slate-400">聖水洞 (Seongsu) 巡禮</p>
+            </div>
+            
+            <div class="mt-4">
+                <div class="transport-info mb-6 bg-teal-50 text-teal-700">
+                    <p>🔻 移動：飯店 ➔ 聖水 (7km) / 🚇 地鐵 2號線：約 20-25 分鐘 / 🚕 計程車：約 20 分鐘</p>
+                </div>
 
-                <div class="timeline-card border-l-teal-500">
-                    <p class="text-sm font-black text-teal-600 mb-1">🥞 11:30</p>
-                    <h3 class="font-bold text-lg">午餐 (大阪燒)</h3>
-                    <p class="text-sm text-blue-600 font-bold mb-2">筑的合作推薦</p>
-                    <div class="text-sm space-y-1 mb-4">
-                        <p>名稱：Oshi Black Seongsu (오시 블랙 성수)</p>
-                        <p>地址：서울 성동구 서울숲4길 22-18 지하1층</p>
-                        <p>🚶 步行：約 6 分鐘</p>
-                    </div>
-                    <a href="https://naver.me/Fwj21rQA" target="_blank" class="btn-naver">開啟 Naver Map</a>
-                </div>
+                <div class="timeline-card border-l-teal-500">
+                    <p class="text-sm font-black text-teal-600 mb-1">🥞 11:30</p>
+                    <h3 class="font-bold text-lg">午餐 (大阪燒)</h3>
+                    <p class="text-sm text-blue-600 font-bold mb-2">筑的合作推薦</p>
+                    <div class="text-sm space-y-1 mb-4">
+                        <p>名稱：Oshi Black Seongsu (오시 블랙 성수)</p>
+                        <p>地址：서울 성동구 서울숲4길 22-18 지하1층</p>
+                        <p>🚶 步行：約 6 分鐘</p>
+                    </div>
+                    <a href="https://naver.me/Fwj21rQA" target="_blank" class="btn-naver">開啟 Naver Map</a>
+                </div>
 
-                <div class="timeline-card border-l-teal-500">
-                    <p class="text-sm font-black text-teal-600 mb-1">🥭 13:30</p>
-                    <h3 class="font-bold text-lg">水果甜點</h3>
-                    <div class="text-sm space-y-1 mb-4">
-                        <p>名稱：Rafre Fruit (라프레플루트)</p>
-                        <p>地址：서울 성동구 서울숲2길 8-8 2층</p>
-                        <p>🚶 步行：約 12 分鐘</p>
-                    </div>
-                    <div class="space-y-2">
-                        <a href="https://naver.me/GbDFc7un" target="_blank" class="btn-naver">開啟 Naver Map</a>
-                        <a href="https://www.catchtable.net/zh-TW/shop/rafre_fruit?ct-referrer=google-maps" target="_blank" class="flex items-center justify-center p-3 bg-red-400 text-white rounded-xl font-bold">候位登記網址 (CatchTable)</a>
-                    </div>
-                </div>
+                <div class="timeline-card border-l-teal-500">
+                    <p class="text-sm font-black text-teal-600 mb-1">🥭 13:30</p>
+                    <h3 class="font-bold text-lg">水果甜點</h3>
+                    <div class="text-sm space-y-1 mb-4">
+                        <p>名稱：Rafre Fruit (라프레플루트)</p>
+                        <p>地址：서울 성동구 서울숲2길 8-8 2층</p>
+                        <p>🚶 步行：約 12 分鐘</p>
+                    </div>
+                    <div class="space-y-2">
+                        <a href="https://naver.me/GbDFc7un" target="_blank" class="btn-naver">開啟 Naver Map</a>
+                        <a href="https://www.catchtable.net/zh-TW/shop/rafre_fruit?ct-referrer=google-maps" target="_blank" class="flex items-center justify-center p-3 bg-red-400 text-white rounded-xl font-bold">候位登記網址 (CatchTable)</a>
+                    </div>
+                </div>
 
-                <div class="timeline-card border-l-teal-500">
-                    <p class="text-sm font-black text-teal-600 mb-1">🍵 15:00</p>
-                    <h3 class="font-bold text-lg">下午茶 (茶室)</h3>
-                    <div class="text-sm space-y-1 mb-4">
-                        <p>名稱：Magpie & Tiger Seongsu Tea Room</p>
-                        <p>地址：서울 성동구 성수이로 97 5층</p>
-                        <p>🚶 步行：約 10 分鐘</p>
-                    </div>
-                    <a href="https://naver.me/GYGqo0YU" target="_blank" class="btn-naver">開啟 Naver Map</a>
-                </div>
+                <div class="timeline-card border-l-teal-500">
+                    <p class="text-sm font-black text-teal-600 mb-1">🍵 15:00</p>
+                    <h3 class="font-bold text-lg">下午茶 (茶室)</h3>
+                    <div class="text-sm space-y-1 mb-4">
+                        <p>名稱：Magpie & Tiger Seongsu Tea Room</p>
+                        <p>地址：서울 성동구 성수이로 97 5층</p>
+                        <p>🚶 步行：約 10 分鐘</p>
+                    </div>
+                    <a href="https://naver.me/GYGqo0YU" target="_blank" class="btn-naver">開啟 Naver Map</a>
+                </div>
 
-                <div class="timeline-card border-l-teal-500">
-                    <p class="text-sm font-black text-teal-600 mb-1">🥧 17:00</p>
-                    <h3 class="font-bold text-lg">點心外帶 (蛋撻)</h3>
-                    <div class="text-sm space-y-1 mb-4">
-                        <p>名稱：Cafe Pick (픽)</p>
-                        <p>地址：서울 성동구 서울숲2길 20-1</p>
-                        <p>🚶 步行：約 8 分鐘</p>
-                    </div>
-                    <a href="https://naver.me/FE3R7cvR" target="_blank" class="btn-naver">開啟 Naver Map</a>
-                </div>
+                <div class="timeline-card border-l-teal-500">
+                    <p class="text-sm font-black text-teal-600 mb-1">🥧 17:00</p>
+                    <h3 class="font-bold text-lg">點心外帶 (蛋撻)</h3>
+                    <div class="text-sm space-y-1 mb-4">
+                        <p>名稱：Cafe Pick (픽)</p>
+                        <p>地址：서울 성동구 서울숲2길 20-1</p>
+                        <p>🚶 步行：約 8 分鐘</p>
+                    </div>
+                    <a href="https://naver.me/FE3R7cvR" target="_blank" class="btn-naver">開啟 Naver Map</a>
+                </div>
 
-                <div class="timeline-card border-l-teal-500">
-                    <p class="text-sm font-black text-teal-600 mb-1">🍪 17:30</p>
-                    <h3 class="font-bold text-lg">伴手禮 (奶油餅乾)</h3>
-                    <p class="text-sm text-blue-600 font-bold mb-2">筑的合作推薦</p>
-                    <div class="text-sm space-y-1 mb-4">
-                        <p>名稱：Bocado Butter (보카도버터 성수 本店)</p>
-                        <p>地址：서울 성동구 연務場7가길 11 1층</p>
-                    </div>
-                    <a href="https://naver.me/G1w7aa7g" target="_blank" class="btn-naver">開啟 Naver Map</a>
-                </div>
+                <div class="timeline-card border-l-teal-500">
+                    <p class="text-sm font-black text-teal-600 mb-1">🍪 17:30</p>
+                    <h3 class="font-bold text-lg">伴手禮 (奶油餅乾)</h3>
+                    <p class="text-sm text-blue-600 font-bold mb-2">筑的合作推薦</p>
+                    <div class="text-sm space-y-1 mb-4">
+                        <p>名稱：Bocado Butter (보카도버터 성수 本店)</p>
+                        <p>地址：서울 성동구 연務場7가길 11 1층</p>
+                    </div>
+                    <a href="https://naver.me/G1w7aa7g" target="_blank" class="btn-naver">開啟 Naver Map</a>
+                </div>
 
-                <div class="transport-info text-center italic text-teal-700">
-                    <p>🔻 移動：聖水 ➔ 飯店 / 🚇 地鐵：約 25 分鐘</p>
-                </div>
-            </div>
-        </section>
+                <div class="transport-info text-center italic text-teal-700">
+                    <p>🔻 移動：聖水 ➔ 飯店 / 🚇 地鐵：約 25 分鐘</p>
+                </div>
+            </div>
+        </section>
 
-        <!-- Day 4 -->
-        <section id="day4" class="scroll-mt-20 mt-12">
-            <div class="day-header">
-                <h2 class="text-2xl font-black text-slate-800 flex items-center gap-2">🗓️ Day 4｜1/19 (一)</h2>
-                <p class="text-sm font-bold text-slate-400">江南醫美日、韓牛晚餐</p>
-            </div>
-            
-            <div class="mt-4">
-                <div class="transport-info mb-6">
-                    <p>🔻 移動：飯店 ➔ 新沙 Imagine Clinic (6km) / 🚕 計程車：約 20-25 分鐘 (推薦)</p>
-                </div>
+        <!-- Day 4 -->
+        <section id="day4" class="scroll-mt-20 mt-12">
+            <div class="day-header">
+                <h2 class="text-2xl font-black text-slate-800 flex items-center gap-2">🗓️ Day 4｜1/19 (一)</h2>
+                <p class="text-sm font-bold text-slate-400">江南醫美日、韓牛晚餐</p>
+            </div>
+            
+            <div class="mt-4">
+                <div class="transport-info mb-6">
+                    <p>🔻 移動：飯店 ➔ 新沙 Imagine Clinic (6km) / 🚕 計程車：約 20-25 分鐘 (推薦)</p>
+                </div>
 
-                <div class="timeline-card medical-card border-l-blue-500">
-                    <p class="text-sm font-black text-blue-600 mb-1">🏥 10:30</p>
-                    <h3 class="font-bold text-lg text-blue-800">醫美站 1 (融脂)</h3>
-                    <p class="text-sm text-blue-600 font-bold mb-2">筑跟喵的合作推薦</p>
-                    <div class="text-sm space-y-1 mt-2 mb-4">
-                        <p>名稱：SANGSANG CLINIC Gangnam (상상의원 강남점)</p>
-                        <p>預約：10:30 (預計 12:30 結束)</p>
-                        <p>地址：서울 강남구 신사동 537-10</p>
-                    </div>
-                    <a href="https://naver.me/GV2L5IJo" target="_blank" class="btn-naver">開啟診所地圖</a>
-                </div>
+                <div class="timeline-card medical-card border-l-blue-500">
+                    <p class="text-sm font-black text-blue-600 mb-1">🏥 10:30</p>
+                    <h3 class="font-bold text-lg text-blue-800">醫美站 1 (融脂)</h3>
+                    <p class="text-sm text-blue-600 font-bold mb-2">筑跟喵的合作推薦</p>
+                    <div class="text-sm space-y-1 mt-2 mb-4">
+                        <p>名稱：SANGSANG CLINIC Gangnam (상상의원 강남점)</p>
+                        <p>預約：10:30 (預計 12:30 結束)</p>
+                        <p>地址：서울 강남구 신사동 537-10</p>
+                    </div>
+                    <a href="https://naver.me/GV2L5IJo" target="_blank" class="btn-naver">開啟診所地圖</a>
+                </div>
 
-                <div class="transport-info text-center mb-6 italic">
-                    <p>🔻 移動：新沙 ➔ 江南站 (3.5km) / 🚕 計程車：約 15 分鐘 / 空檔：約 1.5 小時，可於江南站附近用餐。</p>
-                </div>
+                <div class="transport-info text-center mb-6 italic">
+                    <p>🔻 移動：新沙 ➔ 江南站 (3.5km) / 🚕 計程車：約 15 分鐘 / 空檔：約 1.5 小時，可於江南站附近用餐。</p>
+                </div>
 
-                <div class="timeline-card medical-card border-l-purple-500">
-                    <p class="text-sm font-black text-purple-600 mb-1">🏥 14:30</p>
-                    <h3 class="font-bold text-lg text-purple-800">醫美站 2 (皮膚)</h3>
-                    <p class="text-sm text-purple-600 font-bold mb-2">筑跟喵的合作推薦</p>
-                    <div class="text-sm space-y-2 mt-2 mb-4">
-                        <p>名稱：Doctorpetit Gangnam (닥터쁘띠)</p>
-                        <p>預約：14:30 (TSAI YA CHU / Fang Yu Chuan)</p>
-                        <div class="bg-white p-3 rounded-xl border border-purple-100 font-bold text-slate-700">
-                            <p>● TSAI YA CHU：肉毒 + 海芙電波 300發</p>
-                            <p>● Fang Yu Chuan：水光 + 海芙電波 300發</p>
-                            <p class="text-xs text-slate-400 mt-1">(預計 17:00 結束)</p>
-                        </div>
-                        <p>地址：서울 서초구 강남대로 363 14층</p>
-                    </div>
-                    <a href="https://naver.me/x5Gouu6D" target="_blank" class="btn-naver">開啟診所地圖</a>
-                </div>
+                <div class="timeline-card medical-card border-l-purple-500">
+                    <p class="text-sm font-black text-purple-600 mb-1">🏥 14:30</p>
+                    <h3 class="font-bold text-lg text-purple-800">醫美站 2 (皮膚)</h3>
+                    <p class="text-sm text-purple-600 font-bold mb-2">筑跟喵的合作推薦</p>
+                    <div class="text-sm space-y-2 mt-2 mb-4">
+                        <p>名稱：Doctorpetit Gangnam (닥터쁘띠)</p>
+                        <p>預約：14:30 (TSAI YA CHU / Fang Yu Chuan)</p>
+                        <div class="bg-white p-3 rounded-xl border border-purple-100 font-bold text-slate-700">
+                            <p>● TSAI YA CHU：肉毒 + 海芙電波 300發</p>
+                            <p>● Fang Yu Chuan：水光 + 海芙電波 300發</p>
+                            <p class="text-xs text-slate-400 mt-1">(預計 17:00 結束)</p>
+                        </div>
+                        <p>地址：서울 서초구 강남대로 363 14층</p>
+                    </div>
+                    <a href="https://naver.me/x5Gouu6D" target="_blank" class="btn-naver">開啟診所地圖</a>
+                </div>
 
-                <div class="transport-info text-center mb-6 italic">
-                    <p>🔻 移動：江南站 ➔ 驛三 (1km) / 🚕 計程車：約 5 分鐘 / 🚶 步行：15 分鐘</p>
-                </div>
+                <div class="transport-info text-center mb-6 italic">
+                    <p>🔻 移動：江南站 ➔ 驛三 (1km) / 🚕 計程車：約 5 分鐘 / 🚶 步行：15 分鐘</p>
+                </div>
 
-                <div class="timeline-card border-l-orange-500">
-                    <p class="text-sm font-black text-orange-600 mb-1">🥩 17:30</p>
-                    <h3 class="font-bold text-lg text-orange-800">晚餐 (高級韓牛)</h3>
-                    <p class="text-sm text-blue-600 font-bold mb-2">喵的合作推薦</p>
-                    <div class="text-sm space-y-1 mb-4">
-                        <p>名稱：一片里脊 江南店 (일편등심)</p>
-                        <p>地址：서울 강남구 테헤란로1길 20 3층</p>
-                    </div>
-                    <a href="https://naver.me/FXwGVWLl" target="_blank" class="btn-naver">開啟 Naver Map</a>
-                </div>
+                <div class="timeline-card border-l-orange-500">
+                    <p class="text-sm font-black text-orange-600 mb-1">🥩 17:30</p>
+                    <h3 class="font-bold text-lg text-orange-800">晚餐 (高級韓牛)</h3>
+                    <p class="text-sm text-blue-600 font-bold mb-2">喵的合作推薦</p>
+                    <div class="text-sm space-y-1 mb-4">
+                        <p>名稱：一片里脊 江南店 (일편등심)</p>
+                        <p>地址：서울 강남구 테헤란로1길 20 3층</p>
+                    </div>
+                    <a href="https://naver.me/FXwGVWLl" target="_blank" class="btn-naver">開啟 Naver Map</a>
+                </div>
 
-                <div class="timeline-card">
-                    <p class="text-sm font-black text-slate-500 mb-1">🧢 20:00</p>
-                    <h3 class="font-bold text-lg">回明洞逛街 (MLB)</h3>
-                    <div class="transport-info mb-2">
-                        <p>🔻 移動：江南 ➔ 明洞 (9km) / 🚇 地鐵：約 45-50 分鐘 (推薦)</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+                <div class="timeline-card">
+                    <p class="text-sm font-black text-slate-500 mb-1">🧢 20:00</p>
+                    <h3 class="font-bold text-lg">回明洞逛街 (MLB)</h3>
+                    <div class="transport-info mb-2">
+                        <p>🔻 移動：江南 ➔ 明洞 (9km) / 🚇 地鐵：約 45-50 分鐘 (推薦)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-        <!-- Day 5 -->
-        <section id="day5" class="scroll-mt-20 mt-12 pb-24">
-            <div class="day-header">
-                <h2 class="text-2xl font-black text-gray-700 flex items-center gap-2">🗓️ Day 5｜1/20 (二)</h2>
-                <p class="text-sm font-bold text-slate-400">醫美(Tsai)、弘大、返台</p>
-            </div>
-            
-            <div class="mt-4">
-                <div class="timeline-card border-l-red-600 bg-red-50">
-                    <p class="text-sm font-black text-red-600 mb-1">🧳 09:00</p>
-                    <h3 class="font-bold text-lg text-red-700">退房、前往弘大</h3>
-                    <p class="text-sm text-red-600 font-bold italic underline">注意：今日有 10:00 預約，需提早退房出門。</p>
-                    <div class="transport-info bg-white">
-                        <p>🔻 移動：飯店 ➔ 弘大入口站 (6.5km) / 🚇 地鐵：約 25 分鐘</p>
-                        <p class="font-bold">行李寄放在「弘大入口站」置物櫃。</p>
-                    </div>
-                </div>
+        <!-- Day 5 -->
+        <section id="day5" class="scroll-mt-20 mt-12 pb-24">
+            <div class="day-header">
+                <h2 class="text-2xl font-black text-gray-700 flex items-center gap-2">🗓️ Day 5｜1/20 (二)</h2>
+                <p class="text-sm font-bold text-slate-400">醫美(Tsai)、弘大、返台</p>
+            </div>
+            
+            <div class="mt-4">
+                <div class="timeline-card border-l-red-600 bg-red-50">
+                    <p class="text-sm font-black text-red-600 mb-1">🧳 09:00</p>
+                    <h3 class="font-bold text-lg text-red-700">退房、前往弘大</h3>
+                    <p class="text-sm text-red-600 font-bold italic underline">注意：今日有 10:00 預約，需提早退房出門。</p>
+                    <div class="transport-info bg-white">
+                        <p>🔻 移動：飯店 ➔ 弘大入口站 (6.5km) / 🚇 地鐵：約 25 分鐘</p>
+                        <p class="font-bold">行李寄放在「弘大入口站」置物櫃。</p>
+                    </div>
+                </div>
 
-                <div class="timeline-card medical-card border-l-red-600">
-                    <p class="text-sm font-black text-red-600 mb-1">💉 10:00</p>
-                    <h3 class="font-bold text-lg text-red-700 underline">弘大醫美 (僅 TSAI YA CHU)</h3>
-                    <div class="text-sm space-y-2 mt-2 mb-4">
-                        <p>名稱：Pang Clinic (팡클리닉의원)</p>
-                        <p>地址：서울 마포구 양화로 140 9층 (弘大入口站 9號出口)</p>
-                        <div class="bg-white p-3 rounded-xl border border-red-100 font-bold">
-                            <p>● 預約時間：10:00</p>
-                            <p>● 生日：1993.11.05</p>
-                            <p class="text-red-600">● 項目：美刀300發 + 肉毒直角肩</p>
-                        </div>
-                        <p class="text-xs italic text-slate-500">備註：Fang Yu Chuan 可在弘大附近咖啡廳休息。</p>
-                    </div>
-                    <a href="https://naver.me/FoIbM1ym" target="_blank" class="btn-naver">開啟診所地圖</a>
-                </div>
+                <div class="timeline-card medical-card border-l-red-600">
+                    <p class="text-sm font-black text-red-600 mb-1">💉 10:00</p>
+                    <h3 class="font-bold text-lg text-red-700 underline">弘大醫美 (僅 TSAI YA CHU)</h3>
+                    <div class="text-sm space-y-2 mt-2 mb-4">
+                        <p>名稱：Pang Clinic (팡클리닉의원)</p>
+                        <p>地址：서울 마포구 양화로 140 9층 (弘大入口站 9號出口)</p>
+                        <div class="bg-white p-3 rounded-xl border border-red-100 font-bold">
+                            <p>● 預約時間：10:00</p>
+                            <p>● 生日：1993.11.05</p>
+                            <p class="text-red-600">● 項目：美刀300發 + 肉毒直角肩</p>
+                        </div>
+                        <p class="text-xs italic text-slate-500">備註：Fang Yu Chuan 可在弘大附近咖啡廳休息。</p>
+                    </div>
+                    <a href="https://naver.me/FoIbM1ym" target="_blank" class="btn-naver">開啟診所地圖</a>
+                </div>
 
-                <div class="timeline-card">
-                    <p class="text-sm font-black text-blue-600 mb-1">🍱 12:00</p>
-                    <h3 class="font-bold text-lg">午餐 (烤鰻魚)</h3>
-                    <p class="text-sm text-blue-600 font-bold mb-2">筑的合作推薦</p>
-                    <div class="text-sm space-y-1 mb-4">
-                        <p>名稱：一心鰻魚 (일심장어 홍대본점)</p>
-                        <p>地址：서울 마포구 동교로 219 1층</p>
-                        <p>🚶 步行：約 5 分鐘</p>
-                    </div>
-                    <a href="https://naver.me/Gxk1bzYY" target="_blank" class="btn-naver">開啟地圖連結</a>
-                </div>
+                <div class="timeline-card">
+                    <p class="text-sm font-black text-blue-600 mb-1">🍱 12:00</p>
+                    <h3 class="font-bold text-lg">午餐 (烤鰻魚)</h3>
+                    <p class="text-sm text-blue-600 font-bold mb-2">筑的合作推薦</p>
+                    <div class="text-sm space-y-1 mb-4">
+                        <p>名稱：一心鰻魚 (일심장어 홍대본점)</p>
+                        <p>地址：서울 마포구 동교로 219 1층</p>
+                        <p>🚶 步行：約 5 分鐘</p>
+                    </div>
+                    <a href="https://naver.me/Gxk1bzYY" target="_blank" class="btn-naver">開啟地圖連結</a>
+                </div>
 
-                <div class="timeline-card">
-                    <p class="text-sm font-black text-pink-500 mb-1">🍮 14:00</p>
-                    <h3 class="font-bold text-lg">甜點 (布丁)</h3>
-                    <div class="text-sm space-y-1 mb-4">
-                        <p>名稱：GONGGANGAB (공간갑)</p>
-                        <p>地址：서울 마포구 동교로38길 33-20 2층</p>
-                    </div>
-                    <a href="https://naver.me/FG7x0UVi" target="_blank" class="btn-naver">開啟地圖連結</a>
-                </div>
+                <div class="timeline-card">
+                    <p class="text-sm font-black text-pink-500 mb-1">🍮 14:00</p>
+                    <h3 class="font-bold text-lg">甜點 (布丁)</h3>
+                    <div class="text-sm space-y-1 mb-4">
+                        <p>名稱：GONGGANGAB (공간갑)</p>
+                        <p>地址：서울 마포구 동교로38길 33-20 2층</p>
+                    </div>
+                    <a href="https://naver.me/FG7x0UVi" target="_blank" class="btn-naver">開啟地圖連結</a>
+                </div>
 
-                <div class="timeline-card">
-                    <p class="text-sm font-black text-blue-800 mb-1">🍝 16:00</p>
-                    <h3 class="font-bold text-lg">晚餐 (鮭魚/義大利麵)</h3>
-                    <div class="text-sm space-y-1 mb-4">
-                        <p>名稱：Yeon-eolopda (연어롭다)</p>
-                        <p>地址：서울 마포구 동교로38길 42</p>
-                    </div>
-                    <a href="https://naver.me/5DD4NYJV" target="_blank" class="btn-naver">開啟地圖連結</a>
-                </div>
+                <div class="timeline-card">
+                    <p class="text-sm font-black text-blue-800 mb-1">🍝 16:00</p>
+                    <h3 class="font-bold text-lg">晚餐 (鮭魚/義大利麵)</h3>
+                    <div class="text-sm space-y-1 mb-4">
+                        <p>名稱：Yeon-eolopda (연어롭다)</p>
+                        <p>地址：서울 마포구 동교로38길 42</p>
+                    </div>
+                    <a href="https://naver.me/5DD4NYJV" target="_blank" class="btn-naver">開啟地圖連結</a>
+                </div>
 
-                <div class="timeline-card bg-slate-800 text-white border-l-indigo-400">
-                    <p class="text-sm font-black text-indigo-300 mb-1">🚆 19:00</p>
-                    <h3 class="font-bold text-lg text-indigo-200">前往機場</h3>
-                    <p class="text-sm opacity-80">🔻 移動：從弘大入口站搭乘 機場鐵路 (AREX)。</p>
-                    <p class="text-sm opacity-80">時間：約 55 分鐘直達仁川 T1。</p>
-                </div>
+                <div class="timeline-card bg-slate-800 text-white border-l-indigo-400">
+                    <p class="text-sm font-black text-indigo-300 mb-1">🚆 19:00</p>
+                    <h3 class="font-bold text-lg text-indigo-200">前往機場</h3>
+                    <p class="text-sm opacity-80">🔻 移動：從弘大入口站搭乘 機場鐵路 (AREX)。</p>
+                    <p class="text-sm opacity-80">時間：約 55 分鐘直達仁川 T1。</p>
+                </div>
 
-                <div class="bg-indigo-700 text-white p-6 rounded-3xl shadow-lg flex items-center justify-between">
-                    <div>
-                        <p class="text-sm font-black opacity-80">✈️ 20:30</p>
-                        <h3 class="font-bold text-xl">抵達機場 (仁川 T1)</h3>
-                        <p class="text-sm opacity-80">辦理登機：酷航 TR897 (23:00 起飛)。</p>
-                    </div>
-                    <div class="text-3xl">✈️</div>
-                </div>
-            </div>
-        </section>
+                <div class="bg-indigo-700 text-white p-6 rounded-3xl shadow-lg flex items-center justify-between">
+                    <div>
+                        <p class="text-sm font-black opacity-80">✈️ 20:30</p>
+                        <h3 class="font-bold text-xl">抵達機場 (仁川 T1)</h3>
+                        <p class="text-sm opacity-80">辦理登機：酷航 TR897 (23:00 起飛)。</p>
+                    </div>
+                    <div class="text-3xl">✈️</div>
+                </div>
+            </div>
+        </section>
 
-    </main>
+    </main>
 
 </body>
 </html>
